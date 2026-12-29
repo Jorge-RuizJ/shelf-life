@@ -80,7 +80,7 @@ jobs:
           name: quality-evidence
           path: quality-evidence
       - name: Generate bounded report with course gateway
-        run: python scripts/quality_report.py --evidence quality-evidence --output QUALITY_REPORT.md --human-issue "$HUMAN_ISSUE"
+        run: python scripts/quality_report.py --evidence quality-evidence --output QUALITY_REPORT.md --human-issue "$HUMAN_ISSUE" --offline-demo 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
